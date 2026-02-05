@@ -1,0 +1,26 @@
+{
+  "name": "umabot",
+  "version": "1.0.0",
+  "description": "Bot Rest para un bot discord de umamusume",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/KenyiShigeru/UmaBot.git"
+  },
+  "keywords": [
+    "Umamusume"
+  ],
+  "author": "Kenyi",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/KenyiShigeru/UmaBot/issues"
+  },
+  "homepage": "https://github.com/KenyiShigeru/UmaBot#readme",
+  "dependencies": {
+    "discord.js": "^14.25.1",
+    "dotenv": "^17.2.3"
+  }
+}
